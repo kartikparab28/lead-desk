@@ -170,3 +170,9 @@ The public repository is created. I’m pushing the local history and submission
 Assistant:
 
 The push succeeded. GitHub now shows the public repository with the two-commit history, the new incident report and transcript, and the `51ae6ab` submission commit. I’m doing one final local status check.
+
+Assistant:
+
+Published the completed assignment in [kartikparab28/lead-desk](https://github.com/kartikparab28/lead-desk). The public repository preserves the upstream commit and includes submission commits `51ae6ab` and `b997707`, with the six fixes, regression tests, `INCIDENTS.md`, and this transcript.
+
+All 10 tests pass, and `npm run build` succeeds. The pre-existing `package-lock.json` change remains local and is not included in the public repository.
